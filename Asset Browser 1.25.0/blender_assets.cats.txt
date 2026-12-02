@@ -1,0 +1,20 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+7af14f9f-5790-48f7-91cf-aab71869b2d0:QMM 1.25.0:QMM 1.25.0
+7aff0f7e-c056-4a05-9e15-a73012f547a7:QMM 1.25.0/Alloys:QMM 1.25.0-Alloys
+c37b0340-e48c-417b-946d-d9487aec11bf:QMM 1.25.0/Alloys:QMM 1.25.0-Alloys
+2577b520-c03d-4fad-a97e-54afd080d132:QMM 1.25.0/Alloys/Alloy Steel:QMM 1.25.0-Alloys-Alloy Steel
+fdb8d987-f7a4-405d-9e3a-d95de4a1f5fa:QMM 1.25.0/Alloys/Alloys:QMM 1.25.0-Alloys-Alloys
+639737e5-7064-447c-9150-5f02e7d8c31f:QMM 1.25.0/Alloys/Carbon Steel:QMM 1.25.0-Alloys-Carbon Steel
+8b98e12c-de38-4b04-8588-0a2274c091a1:QMM 1.25.0/Alloys/Specialty Steel:QMM 1.25.0-Alloys-Specialty Steel
+b8df5c07-2b12-4953-8900-a875c1c6b0df:QMM 1.25.0/Alloys/Stainless Steel:QMM 1.25.0-Alloys-Stainless Steel
+56cd9aa6-9811-4e62-a6ee-d7632a9d560c:QMM 1.25.0/Base Metals:QMM 1.25.0-Base Metals
+9ad51459-afab-4ff4-96f4-ef8cd73cf0b9:QMM 1.25.0/Extras:QMM 1.25.0-Extras
+60fc4941-266b-4b02-a100-10e7d00f7c8c:QMM 1.25.0/Minor Metals:QMM 1.25.0-Minor Metals
+e667f12e-f363-4ada-8782-f15286d10293:QMM 1.25.0/Noble Metals:QMM 1.25.0-Noble Metals
